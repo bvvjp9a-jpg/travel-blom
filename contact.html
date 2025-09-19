@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Travel Blom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Travel Blom</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our travel experts for personalized assistance</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <!-- Form and Email Template Grid -->
+            <div class="form-template-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send us a Message</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="destination">Interested Destination</label>
+                            <select id="destination" name="destination">
+                                <option value="">Select a destination</option>
+                                <option value="beach">Beach Destinations</option>
+                                <option value="cultural">Cultural & Historical Sites</option>
+                                <option value="adventure">Adventure Tourism</option>
+                                <option value="luxury">Luxury Travel</option>
+                                <option value="family">Family Friendly</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">Budget Range</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select budget range</option>
+                                <option value="budget">Budget ($500 - $1,500)</option>
+                                <option value="mid">Mid-range ($1,500 - $3,000)</option>
+                                <option value="luxury">Luxury ($3,000+)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="Tell us about your travel plans, preferences, or any questions you have..."
+                                required></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <span class="checkmark"></span>
+                                Subscribe to our newsletter for travel tips and exclusive offers
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Email Template Preview -->
+                <div class="email-template-container">
+                    <h2>Email Template Preview</h2>
+                    <p>When you submit our contact form, we receive a professional email formatted like this:</p>
+
+                    <div class="email-template-preview">
+                        <div class="email-header">
+                            <h3>New Travel Inquiry</h3>
+                            <p>Travel Blom Customer Contact Form</p>
+                        </div>
+
+                        <div class="email-content">
+                            <h4>Customer Information</h4>
+
+                            <div class="email-field">
+                                <strong>Full Name:</strong>
+                                <span>John Smith (Example)</span>
+                            </div>
+
+                            <div class="email-field">
+                                <strong>Email Address:</strong>
+                                <span>john.smith@email.com</span>
+                            </div>
+
+                            <div class="email-field">
+                                <strong>Phone Number:</strong>
+                                <span>+1 (555) 123-4567</span>
+                            </div>
+
+                            <div class="email-field">
+                                <strong>Interested Destination:</strong>
+                                <span>Beach Destinations</span>
+                            </div>
+
+                            <div class="email-field">
+                                <strong>Budget Range:</strong>
+                                <span>Mid-range ($1,500 - $3,000)</span>
+                            </div>
+
+                            <div class="email-field">
+                                <strong>Message:</strong>
+                                <span>Hi! I'm planning a honeymoon trip for next summer and would love to visit some
+                                    beautiful beach destinations...</span>
+                            </div>
+
+                            <div class="email-field">
+                                <strong>Newsletter Subscription:</strong>
+                                <span>Yes</span>
+                            </div>
+
+                            <div class="email-field">
+                                <strong>Inquiry Date:</strong>
+                                <span id="templateCurrentDate"></span>
+                            </div>
+                        </div>
+
+                        <div class="email-footer">
+                            <p>&copy; 2025 Travel Blom. All rights reserved.</p>
+                            <p>Response required within 24 hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Information Section -->
+            <div class="contact-info-section">
+                <h2>Get in Touch</h2>
+                <p>Our travel experts are here to help you plan your perfect trip. Reach out to us through any of the
+                    following channels:</p>
+
+                <div class="contact-info-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Office Address</h3>
+                            <p>123 Travel Street<br>Da Nang City, 550000<br>Vietnam</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+84 (236) 123-4567</p>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>info@travelblom.com</p>
+                            <p>support@travelblom.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Business Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                            <p>Saturday: 10:00 AM - 4:00 PM</p>
+                            <p>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-contact">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How do I get personalized recommendations?</h3>
+                    <p>Simply fill out our contact form with your preferences, budget, and travel dates. Our experts
+                        will create a customized itinerary for you.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you charge for consultation?</h3>
+                    <p>Initial consultation and basic recommendations are completely free. We only charge for detailed
+                        itinerary planning and booking services.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How quickly do you respond?</h3>
+                    <p>We typically respond to all inquiries within 24 hours during business days, and within 48 hours
+                        on weekends.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can you help with group travel?</h3>
+                    <p>Absolutely! We specialize in group travel planning for families, friends, and corporate trips of
+                        all sizes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <i class="fas fa-check-circle"></i>
+                <h3>Message Sent Successfully!</h3>
+                <p>Thank you for contacting Travel Blom. We'll get back to you within 24 hours with personalized
+                    recommendations for your trip.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Travel Blom</h4>
+                    <p>Your trusted partner for amazing travel experiences worldwide.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Travel Blom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

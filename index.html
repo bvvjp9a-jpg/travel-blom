@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Blom - Discover Amazing Destinations</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Travel Blom</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Next Adventure</h1>
+            <p>Explore amazing destinations around the world with personalized recommendations</p>
+            <button class="cta-button" onclick="scrollToRecommendations()">Start Exploring</button>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro">
+        <div class="container">
+            <h2>Welcome to Travel Blom</h2>
+            <p>We help you discover the world's most beautiful destinations based on your preferences. From pristine
+                beaches to ancient temples and vibrant countries, we provide personalized travel recommendations to make
+                your journey unforgettable.</p>
+        </div>
+    </section>
+
+    <!-- Destination Recommendations -->
+    <section class="recommendations" id="recommendations">
+        <div class="container">
+            <h2>Discover Amazing Destinations</h2>
+
+            <!-- Beach Recommendations -->
+            <div class="recommendation-section">
+                <h3><i class="fas fa-umbrella-beach"></i> Beach Paradise</h3>
+                <div class="destination-grid">
+                    <div class="destination-card">
+                        <img src="./images/maldives.jpg" alt="Maldives Beach" loading="lazy">
+                        <div class="card-content">
+                            <h4>Maldives</h4>
+                            <p>Crystal clear waters and overwater bungalows make the Maldives a tropical paradise
+                                perfect for romance and relaxation.</p>
+                            <div class="card-features">
+                                <span><i class="fas fa-swimmer"></i> Snorkeling</span>
+                                <span><i class="fas fa-spa"></i> Spa Resorts</span>
+                                <span><i class="fas fa-cocktail"></i> Luxury Dining</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <img src="./images/santorini.jpg" alt="Santorini Beach" loading="lazy">
+                        <div class="card-content">
+                            <h4>Santorini, Greece</h4>
+                            <p>Dramatic cliffs, white-washed buildings, and stunning sunsets create an unforgettable
+                                Mediterranean experience.</p>
+                            <div class="card-features">
+                                <span><i class="fas fa-camera"></i> Photography</span>
+                                <span><i class="fas fa-wine-glass"></i> Wine Tasting</span>
+                                <span><i class="fas fa-sun"></i> Sunset Views</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Temple Recommendations -->
+            <div class="recommendation-section">
+                <h3><i class="fas fa-place-of-worship"></i> Cultural Heritage</h3>
+                <div class="destination-grid">
+                    <div class="destination-card">
+                        <img src="./images/AngkorWat.jpg" alt="Angkor Wat" loading="lazy">
+                        <div class="card-content">
+                            <h4>Angkor Wat, Cambodia</h4>
+                            <p>The world's largest religious monument, showcasing magnificent Khmer architecture and
+                                centuries of history.</p>
+                            <div class="card-features">
+                                <span><i class="fas fa-history"></i> Ancient History</span>
+                                <span><i class="fas fa-walking"></i> Temple Tours</span>
+                                <span><i class="fas fa-sunrise"></i> Sunrise Views</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <img src="./images/KyotoTemples.jpg" alt="Kyoto Temple" loading="lazy">
+                        <div class="card-content">
+                            <h4>Kyoto Temples, Japan</h4>
+                            <p>Experience the serene beauty of traditional Japanese temples surrounded by bamboo forests
+                                and zen gardens.</p>
+                            <div class="card-features">
+                                <span><i class="fas fa-leaf"></i> Zen Gardens</span>
+                                <span><i class="fas fa-torii-gate"></i> Traditional Culture</span>
+                                <span><i class="fas fa-cherry-blossom"></i> Cherry Blossoms</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Country-based Recommendations -->
+            <div class="recommendation-section">
+                <h3><i class="fas fa-globe"></i> Explore by Country</h3>
+                <div class="country-selector">
+                    <button class="country-btn active" onclick="showCountry('thailand')">Thailand</button>
+                    <button class="country-btn" onclick="showCountry('italy')">Italy</button>
+                </div>
+
+                <div class="country-content" id="thailand" style="display: block;">
+                    <div class="destination-grid">
+                        <div class="destination-card">
+                            <img src="./images/thailand.jpg" alt="Bangkok Thailand" loading="lazy">
+                            <div class="card-content">
+                                <h4>Bangkok</h4>
+                                <p>Thailand's vibrant capital offers golden temples, floating markets, and incredible
+                                    street food culture.</p>
+                                <div class="card-features">
+                                    <span><i class="fas fa-utensils"></i> Street Food</span>
+                                    <span><i class="fas fa-shopping-bag"></i> Markets</span>
+                                    <span><i class="fas fa-place-of-worship"></i> Temples</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="destination-card">
+                            <img src="./images/phuket.jpg" alt="Phuket Thailand" loading="lazy">
+                            <div class="card-content">
+                                <h4>Phuket</h4>
+                                <p>Thailand's largest island featuring pristine beaches, luxury resorts, and vibrant
+                                    nightlife.</p>
+                                <div class="card-features">
+                                    <span><i class="fas fa-umbrella-beach"></i> Beaches</span>
+                                    <span><i class="fas fa-cocktail"></i> Nightlife</span>
+                                    <span><i class="fas fa-ship"></i> Island Hopping</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="country-content" id="italy" style="display: none;">
+                    <div class="destination-grid">
+                        <div class="destination-card">
+                            <img src="./images/rome.jpg" alt="Rome Italy" loading="lazy">
+                            <div class="card-content">
+                                <h4>Rome</h4>
+                                <p>The Eternal City where ancient history meets modern life, featuring the Colosseum,
+                                    Vatican, and incredible cuisine.</p>
+                                <div class="card-features">
+                                    <span><i class="fas fa-landmark"></i> Ancient Sites</span>
+                                    <span><i class="fas fa-pizza-slice"></i> Italian Cuisine</span>
+                                    <span><i class="fas fa-church"></i> Vatican</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="destination-card">
+                            <img src="./images/Venice.jpg" alt="Venice Italy" loading="lazy">
+                            <div class="card-content">
+                                <h4>Venice</h4>
+                                <p>The floating city of canals, gondolas, and stunning architecture that captures hearts
+                                    worldwide.</p>
+                                <div class="card-features">
+                                    <span><i class="fas fa-water"></i> Canals</span>
+                                    <span><i class="fas fa-camera"></i> Architecture</span>
+                                    <span><i class="fas fa-palette"></i> Art Museums</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Travel Blom</h4>
+                    <p>Your trusted partner for amazing travel experiences worldwide.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Travel Blom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
